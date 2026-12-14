@@ -1,0 +1,7 @@
+{
+  "uuid": "quick-share@local",
+  "name": "Packet",
+  "description": "Open Packet and share files from the GNOME desktop.",
+  "version": 2,
+  "shell-version": ["42", "43", "44", "45", "46", "47", "48", "49", "50", "51"]
+}
