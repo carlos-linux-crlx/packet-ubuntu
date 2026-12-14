@@ -1,5 +1,7 @@
 # Third-party code and components
 
+The original integration code in this repository is licensed under MIT (see [LICENSE](LICENSE)). That license applies only to files authored for this project. It does not change the license of separately installed runtime dependencies or the upstream Packet Nautilus plugin copied by the installer.
+
 ## Source code provenance
 
 The GNOME Shell extension and shell scripts in this project were written for this integration. No third-party source files or code snippets are vendored in this repository.
