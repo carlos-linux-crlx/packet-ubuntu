@@ -10,7 +10,7 @@ From this folder, run:
 ./install.sh
 ```
 
-The installer adds Flathub for your user, installs Packet and Nautilus' Python integration packages, grants Packet access to the Nautilus extensions folder, copies Packet's own Nautilus plugin from the installed Flatpak, and installs the top-bar extension. It uses `sudo` only for the Ubuntu package install. It also attempts to enable the extension and launch Packet. If GNOME has not discovered the new extension yet, sign out and back in, then run `gnome-extensions enable packet@local`.
+The installer adds Flathub for your user, installs Packet and Nautilus' Python integration packages, grants Packet access to the Nautilus extensions folder, copies Packet's own Nautilus plugin from the installed Flatpak, and installs the top-bar extension. It uses `sudo` only for the Ubuntu package install. It also attempts to enable the extension and launch Packet. If GNOME has not discovered the new extension yet, sign out and back in, then run `gnome-extensions enable quick-share@local`.
 
 ## Use
 
