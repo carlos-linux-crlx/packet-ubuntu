@@ -28,6 +28,6 @@ Run `./uninstall-extension.sh` to remove the top-bar shortcut and Packet context
 flatpak uninstall --user io.github.nozwock.Packet
 ```
 
-## Code and attribution
+## License and attribution
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the source-code provenance, runtime dependencies, and upstream attribution. The GNOME Shell part is GJS because extensions execute inside GNOME Shell; Packet itself provides the Rust implementation of Quick Share. The installer copies Packet's Nautilus plugin from the installed Packet Flatpak rather than embedding a copy in this project. The integration itself does not include or modify Packet's Rust protocol code.
+The original integration code in this repository is licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for source provenance and runtime dependencies. The Nautilus plugin copied from Packet remains under Packet’s GPL-3.0 license; the MIT license does not relicense that upstream file. The GNOME Shell part is GJS because extensions execute inside GNOME Shell; Packet itself provides the Rust implementation of Quick Share. The installer copies Packet's Nautilus plugin from the installed Packet Flatpak rather than embedding a copy in this project. The integration itself does not include or modify Packet's Rust protocol code.
